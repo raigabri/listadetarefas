@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Lista de Tarefas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="auth-page"> 
+    
+    <div id="auth-section" class="todo-wrapper">
+        <h1 id="auth-title">Entrar</h1>
+        <div class="input-group-auth">
+            <div class="field">
+                <i class="fa-solid fa-envelope"></i>
+                <input type="email" id="emailInput" placeholder="Insira seu e-mail">
+            </div>
+            <div class="field">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" id="passwordInput" placeholder="Sua senha">
+            </div>
+            <button id="loginBtn">Acessar Minha Conta</button>
+            <p class="auth-text">Não tem uma conta?</p>
+            <a href="cadastro.html" class="btn-secondary-link">Criar Conta Agora</a>
+        </div>
+    </div> <div id="app-section" class="todo-wrapper" style="display: none;">
+        <header>
+            <div class="user-info">
+                <span id="userDisplayName"></span>
+                <button id="logoutBtn">Sair</button>
+            </div>
+            <h1><i class="fa-solid fa-list-check"></i> Minhas Tarefas</h1>
+        </header>
+
+        <div class="input-group">
+            <input type="text" id="taskInput" placeholder="O que precisa ser feito?">
+            <button id="addBtn"><i class="fa-solid fa-plus"></i></button>
+        </div>
+
+        <ul id="taskList"></ul>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
+
